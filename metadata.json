@@ -1,0 +1,6 @@
+{
+  "name": "CardGuard Fraud Intelligence",
+  "description": "Credit card transaction and fraud pattern analysis workbench with Python outlier rules, Oracle SQL velocity checks, Power BI flagged-transaction dashboard, PDF export, and downloadable deliverable suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
